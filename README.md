@@ -20,6 +20,7 @@ I use AI coding agents heavily and say so in my PRs. [All my merged PRs](https:/
 
 #### Side projects
 
+- 安居不迷路: a LINE assistant that helps people in Taiwan find rentals and housing subsidies, built with my AgentJE partner. Bronze award, 2026 AI 公益創新競賽 (Atrust Education Foundation)
 - [TaiwanIdeaLab](https://idealab.agentje.com/): describe what you want to build, and it looks for products and open-source projects that already do it, so you know whether to reuse, adapt or build
 - [twstock-predictor](https://github.com/nrps9909/twstock-predictor): Taiwan stock analysis with factor scoring and forecasting models
 - [HerdBrake](https://github.com/nrps9909/herdbrake): built with a teammate at the BUILDMODE × SITCON 2026 hackathon; AI agents propose payments, rules and a human approve them
