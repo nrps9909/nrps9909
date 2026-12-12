@@ -8,7 +8,10 @@ Before that I spent a year as a part-time QA intern at CommScope RUCKUS, working
 
 Most of my public work is small fixes to libraries I use every day, mainly [Ant Design](https://github.com/ant-design/ant-design) and the react-component packages under it. I usually end up on keyboard and focus bugs, accessibility, and Traditional Chinese wording that reads like it was written in Taiwan.
 
-As of November 2026 I have 93 merged PRs in projects maintained by others, 27 of them in ant-design/ant-design. A few I'm happy with:
+In the 12 months through December 12, 2026, I had 95 public pull requests merged across 47 repositories outside my account, including 28 in ant-design/ant-design.
+
+- [Krita AI Diffusion #2674](https://github.com/Acly/krita-ai-diffusion/pull/2674) keeps pending event loop tasks alive until they finish
+- [Ant Design #60018](https://github.com/ant-design/ant-design/pull/60018) gives numeric and string values distinct keys in Checkbox.Group
 
 - [menu #899](https://github.com/react-component/menu/pull/899): pressing Escape in a submenu now closes just the submenu
 - [ant-design #59126](https://github.com/ant-design/ant-design/pull/59126): a Notification close button no longer submits the form around it
@@ -16,7 +19,11 @@ As of November 2026 I have 93 merged PRs in projects maintained by others, 27 of
 - [marked #4086](https://github.com/markedjs/marked/pull/4086): tabs inside list items survive parsing
 - zh-TW translations for [Neovim](https://github.com/neovim/neovim/pull/41273), [Logseq](https://github.com/logseq/logseq/pull/13012), [Payload](https://github.com/payloadcms/payload/pull/17744), [LocalSend](https://github.com/localsend/localsend/pull/3272) and [Ant Design's DatePicker](https://github.com/ant-design/ant-design/pull/59129)
 
-I use AI coding agents heavily and say so in my PRs. [All my merged PRs](https://github.com/search?q=is%3Apr+author%3Anrps9909+is%3Amerged&type=pullrequests)
+I use AI coding agents heavily and say so in my PRs. [Merged contributions outside my account](https://github.com/search?q=is%3Apr+author%3Anrps9909+is%3Amerged+is%3Apublic+-user%3Anrps9909&type=pullrequests)
+
+#### Independent research
+
+[Bounded line search](https://github.com/nrps9909/line-search-frontier) asks how much faster a searcher can find a hidden target on average while keeping a worst-case travel guarantee. With 64 possible sites on each side and a uniform target, the exact schedule averages 128.61 steps, compared with 158.52 for doubling and 130.45 for a tuned geometric rule. The AI-assisted study includes [replayable results](https://github.com/nrps9909/line-search-frontier/blob/main/results.csv) and an independent simulator that checks all 17,576 discovery orders through radius eight.
 
 #### Side projects
 
